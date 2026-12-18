@@ -16,11 +16,13 @@ Poniższe zrzuty pochodzą z symulatora Garmin Venu 2S. Dane i wynik na przykła
 | --- | --- |
 | ![Edycja napoju](screenshots/venu2s-napoj.png) | ![Wykres szacowanego stężenia po dodaniu napoju](screenshots/venu2s-prognoza.png) |
 
+**Podgląd Glance** pokazuje szacowane stężenie i przybliżony czas osiągnięcia 0‰ bez otwierania pełnego ekranu aplikacji.
+
+![Podgląd Glance na Venu 2S](screenshots/venu2s-glance.png)
+
 ## Instalacja na zegarku
 
-1. Wybierz plik odpowiadający dokładnie modelowi zegarka:
-   - **Venu 2S:** [AlkoLog-venu2s.prg](venu2s/AlkoLog-venu2s.prg)
-   - **fēnix 7X Pro:** [AlkoLog-fenix7xpro.prg](fenix7xpro/AlkoLog-fenix7xpro.prg)
+1. Pobierz z [wydań AlkoLog na GitHubie](https://github.com/cezarypiatek/AlkoLogRelease/releases) plik `.prg` odpowiadający dokładnie modelowi Twojego zegarka.
 2. Podłącz zegarek kablem USB do komputera i otwórz jego pamięć w Eksploratorze plików. Jeśli pojawi się pytanie o tryb połączenia, wybierz przesyłanie plików.
 3. Otwórz folder `GARMIN/Apps` w pamięci zegarka i skopiuj do niego właściwy plik `.prg`.
 4. Bezpiecznie odłącz zegarek, a następnie znajdź i uruchom **AlkoLog** na liście aplikacji zegarka. W razie potrzeby uruchom zegarek ponownie.
